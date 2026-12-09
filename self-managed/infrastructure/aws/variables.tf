@@ -176,7 +176,7 @@ variable "base_scenario" {
 
 variable "scenario" {
   description = "Prerequisites scenario to run at the end of infrastructure provision"
-  default     = "00_test_base"
+  default     = "00_base_scenario"
 }
 
 variable "solve_scenario" {
